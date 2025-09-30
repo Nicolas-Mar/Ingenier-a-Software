@@ -1,4 +1,3 @@
-/*
 const CACHE_NAME = 'inventory-v1';
 const urlsToCache = [
   '/',
@@ -26,4 +25,3 @@ self.addEventListener('fetch', event => {
       })
   );
 });
-*/
